@@ -1,0 +1,12 @@
+{
+    "meta": {
+        "module": "metricsvtringify",
+        "uuid": 14421585,
+        "checksum": "gr5cx8"
+    },
+    "settings": {
+        "retries": 3,
+        "enabled": true,
+        "mode": "debug"
+    }
+}
